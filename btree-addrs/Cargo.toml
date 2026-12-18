@@ -1,0 +1,19 @@
+[package]
+name = "btree-addrs"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+# Keep libtest from receiving criterion flags under `cargo bench -- ...`.
+bench = false
+
+[dependencies]
+clap.workspace = true
+rand.workspace = true
+
+[dev-dependencies]
+criterion.workspace = true
+
+[[bench]]
+name = "btree_addrs"
+harness = false

@@ -1,0 +1,9 @@
+[workspace]
+resolver = "3"
+members = ["btree-addrs"]
+
+[workspace.dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+criterion = "0.8.2"
+rand = "0.10.5"
